@@ -69,7 +69,7 @@ Previously: full-stack at **Aryaka Networks**, and MCA from **NIT Calicut**.
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=sumityadavs7y&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumityadavs7y&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumityadavs7y&layout=compact&theme=transparent&hide_border=true&langs_count=8&hide=Jupyter%20Notebook" alt="Top languages"/>
 </p>
 
 <p align="center">
