@@ -1,12 +1,21 @@
 <!--
   GitHub Profile README for https://github.com/sumityadavs7y
   Special repo name must be exactly: sumityadavs7y/sumityadavs7y
+
+  Stats SVG (assets/github-metrics.svg) and contribution snake (output branch)
+  appear after the Metrics and Snake GitHub Actions run once.
 -->
 
 <h1 align="center">Hi, I'm Sumit Yadav</h1>
 
 <p align="center">
-  Senior Software Engineer · Distributed systems, cloud-native backends & AI developer tooling<br/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer;Backend+%26+Platform;AI+Developer+Tooling" alt="Typing headline"/>
+  </a>
+</p>
+
+<p align="center">
+  Distributed systems, cloud-native backends & AI developer tooling<br/>
   Delhi, India
 </p>
 
@@ -14,6 +23,7 @@
   <a href="mailto:sumits7y@gmail.com"><img src="https://img.shields.io/badge/Email-sumits7y%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://linkedin.com/in/sumits7y"><img src="https://img.shields.io/badge/LinkedIn-sumits7y-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/sumityadavs7y"><img src="https://img.shields.io/badge/GitHub-sumityadavs7y-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <img src="https://komarev.com/ghpvc/?username=sumityadavs7y&style=flat-square&color=0E75B6" alt="Profile views"/>
 </p>
 
 ---
@@ -58,22 +68,29 @@ Previously: full-stack at **Aryaka Networks**, and MCA from **NIT Calicut**.
 
 | Project | What it is |
 | --- | --- |
-| **Digital Signage** | Web + Android TV app to schedule and broadcast content across displays — adopted by 10+ companies |
-| **Chat.io** | Real-time MEAN + Socket.IO messaging with 50+ concurrent rooms and sub-100ms delivery |
-| **Distributed Cloud Storage** | Fault-tolerant Python/Flask storage with sharding across 5+ nodes (survives 2 simultaneous failures) |
-| **eXperimental OS** | Toy OS kernel (SPL/XSM) with demand paging, PCBs, and a basic filesystem |
+| [**Digital Signage**](https://github.com/sumityadavs7y/DSScreenApp) | Web + Android TV app to schedule and broadcast content across displays — adopted by 10+ companies |
+| [**Chat.io**](https://github.com/sumityadavs7y/chatio-nodejs) | Real-time MEAN + Socket.IO messaging with 50+ concurrent rooms and sub-100ms delivery |
+| [**Distributed Cloud Storage**](https://github.com/sumityadavs7y/Simple-cloud-storage) | Fault-tolerant Python/Flask storage with sharding across 5+ nodes (survives 2 simultaneous failures) |
+| [**eXperimental OS**](https://github.com/sumityadavs7y/eXperimentalOS) | Toy OS kernel (SPL/XSM) with demand paging, PCBs, and a basic filesystem |
 
 ---
 
 ### GitHub stats
 
+<!-- Appears after the Metrics workflow runs once and commits assets/github-metrics.svg -->
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=sumityadavs7y&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumityadavs7y&layout=compact&theme=transparent&hide_border=true&langs_count=8&hide=Jupyter%20Notebook" alt="Top languages"/>
+  <img src="./assets/github-metrics.svg" alt="GitHub metrics" width="100%"/>
 </p>
 
+### Contribution snake
+
+<!-- Appears after the Snake workflow runs once and publishes to the output branch -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sumityadavs7y&theme=transparent&hide_border=true" alt="GitHub streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumityadavs7y/sumityadavs7y/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumityadavs7y/sumityadavs7y/output/github-contribution-grid-snake.svg"/>
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/sumityadavs7y/sumityadavs7y/output/github-contribution-grid-snake.svg"/>
+  </picture>
 </p>
 
 ---
