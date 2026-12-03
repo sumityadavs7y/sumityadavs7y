@@ -1,14 +1,11 @@
+# Optional: requires repo secret METRICS_TOKEN (classic PAT, no scopes needed).
+# README currently uses github-stats-extended so the profile stays visible without this.
 name: Generate GitHub metrics
 
 on:
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths-ignore:
-      - "assets/github-metrics.svg"
 
 jobs:
   github-metrics:
@@ -32,4 +29,4 @@ jobs:
           plugin_isocalendar: yes
           output_action: commit
           committer_token: ${{ secrets.GITHUB_TOKEN }}
-          committer_message: "chore: update github-metrics.svg [Skip GitHub Action]"
+          committer_message: "chore: update github-metrics.svg [skip ci]"
